@@ -16,6 +16,8 @@
 
 ---
 
+这份非官方中文架构笔记由[岚叔（Lanshu / cclank）](https://lanshuagent.com/)整理维护。读 [Agent Loop 和提示词组装](concepts/agent-loop-and-prompt-assembly.md)时，可以对照[工作目录与 AGENTS.md 的实测记录](https://lanshuagent.com/essays/x-2044235018567069697/)。旧版实测和当前源码有时间差，请以你使用的版本为准。更多[Agent 实战笔记](https://lanshuagent.com/agent/)。
+
 ## 目录结构
 ### 核心架构
 
