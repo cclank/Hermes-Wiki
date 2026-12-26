@@ -163,6 +163,16 @@
 - **配合 Hermes Agent**: 在 config.yaml 中设置 `skills.config.wiki.path: ~/Hermes-Wiki`
 
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2FHermes-Wiki&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/Hermes-Wiki&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/Hermes-Wiki&amp;type=date&amp;legend=top-left" />
+    <img alt="cclank/Hermes-Wiki 的 Star 增长曲线" src="https://api.star-history.com/chart?repos=cclank/Hermes-Wiki&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
 ---
 
 *本文档基于 Hermes Agent 源码分析生成。*
